@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy New Year 🎉</title>
+<style>
+body{
+  margin:0;
+  font-family: system-ui, Arial;
+  background: linear-gradient(135deg,#ffe6f0,#e6f2ff);
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+}
+h1{margin:30px 0 10px}
+button{
+  padding:14px 20px;
+  margin:8px;
+  border:none;
+  border-radius:16px;
+  font-size:1.05rem;
+  background:white;
+  box-shadow:0 8px 18px rgba(0,0,0,.15);
+  cursor:pointer;
+}
+.message{
+  display:none;
+  background:white;
+  border-radius:18px;
+  padding:20px;
+  margin:15px;
+  max-width:90%;
+  box-shadow:0 10px 25px rgba(0,0,0,.18);
+}
+.show{display:block}
+.gif{
+  position:fixed;
+  bottom:15px;
+  left:50%;
+  transform:translateX(-50%);
+}
+.gif img{
+  width:140px;
+  border-radius:16px;
+}
+</style>
+</head>
+<body>
+
+<h1>Choose an option ✨</h1>
+
+<div>
+  <button onclick="showMsg('f')">For Friends 💛</button>
+  <button onclick="showMsg('fa')">For Family 🧡</button>
+  <button onclick="showMsg('s')">For Someone Special 💖</button>
+</div>
+
+<div id="f" class="message">
+  <h2>Happy New Year! 🎉🥳</h2>
+  <p>May your year be full of laughter, success, and smiles 😊</p>
+</div>
+
+<div id="fa" class="message">
+  <h2>Happy New Year! 🎊👨‍👩‍👧‍👦</h2>
+  <p>Wishing health, happiness, and togetherness 🥰</p>
+</div>
+
+<div id="s" class="message">
+  <h2>Happy New Year! 💫💞</h2>
+  <p>Here’s to love, memories, and beautiful moments 😍</p>
+</div>
+
+<div class="gif">
+  <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+</div>
+
+<script>
+function showMsg(id){
+  document.querySelectorAll('.message').forEach(m=>m.classList.remove('show'));
+  document.getElementById(id).classList.add('show');
+  window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
